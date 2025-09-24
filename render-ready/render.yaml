@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: flask-20-views-demo
+    env: docker
+    plan: free
+    autoDeploy: true
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /health
+    envVars:
+      - key: VIEW_LIMIT
+        value: "20"
+      - key: SECRET_KEY
+        value: "replace-with-a-long-random-string"
